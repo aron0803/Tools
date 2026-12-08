@@ -24,7 +24,7 @@
     "LogitechSwitcher": {
       "name": "羅技設備切換器",
       "description": "快速切換羅技鍵盤滑鼠到不同主機，支援極速並行切換、螢幕四邊緣科技冰藍燈條與切入連線提示、全域快捷鍵 Ctrl+1/2/3、暫停功能與開機自動啟動，一鍵切換所有 Easy-Switch 設備。",
-      "version": "1.4.1",
+      "version": "1.4.2",
       "category": "系統工具"
     },
     "CopyPathTool": {
